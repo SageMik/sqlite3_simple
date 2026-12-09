@@ -36,6 +36,9 @@ runs:
         echo "name=$name v$version" >> "$GITHUB_OUTPUT"
         echo "::notice::Release 名称为 $name v$version"
 
+    - name: 配置 pub.dev 发布凭据（GitHub OIDC）
+      uses: flutter-actions/setup-pubdev-credentials@v1
+
     - name: 解析依赖
       shell: bash
       run: flutter pub get
