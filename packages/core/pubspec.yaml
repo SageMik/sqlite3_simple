@@ -13,8 +13,6 @@ topics:
   - pinyin
   - chinese
   - tokenizer
-  - ffi
-  - hooks
 
 dependencies:
   archive: ^4.0.0
