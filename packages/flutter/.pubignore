@@ -1,0 +1,7 @@
+/pubspec.lock
+**/doc/api/
+.dart_tool/
+build/
+
+/example/*
+!/example/lib/
