@@ -110,7 +110,7 @@ final jiebaDictSql = await sqlite3.saveJiebaDict(jiebaDictPath); // 返回值即
 参阅 [`sqlite3`](https://github.com/simolus3/sqlite3.dart/tree/main/sqlite3) 的说明，通过 `sqlite3.open()` 或 `sqlite3.openInMemory()` 打开数据库。
 
 ```dart
-final db = sqlite.open('$filename');
+final db = sqlite3.open('$filename');
 ```
 
 如需启用结巴分词，Dart 和 Flutter 项目都请执行 `"SELECT jieba_dict('$jiebaDictPath')"` 语句，以修改 Simple 扩展读取结巴分词字典的路径：

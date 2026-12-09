@@ -14,7 +14,7 @@ final class DefaultSimpleBridgeCallbacks extends SimpleBridgeCallbacks {
   DefaultSimpleBridgeCallbacks(Map<String, Uint8List> files)
     : _wasi = wasd.WASI(preopens: const {'.': '.'}, files: files);
 
-  /// 将 Wasm 模块导出的线性内存交由宿主，供内部 [_wasi] 进行文件读写，一般在 [WebAssembly.instantiateStreaming] 模块实例化后调用。
+  /// 将 Wasm 模块导出的线性内存交由宿主，供内部 [_wasi] 进行文件读写，一般在 `WebAssembly.instantiateStreaming` 模块实例化后调用。
   void bindLinearMemory(Memory memory) {
     _memory = memory;
     _wasi.finalizeBindings(

@@ -14,7 +14,7 @@ extension Sqlite3SimpleCoreEx on Sqlite3 {
   /// 加载 Simple 扩展，请在打开数据库前调用。
   ///
   /// 如需结巴分词功能，请确保结巴分词文件本地可读，可参考或直接调用 [saveJiebaDictFromBytes] 。
-  /// 若使用 [`package:sqlite3_simple`](https://pub.dev/packages/sqlite3_simple) Flutter 库，还可参考或直接调用 [saveJiebaDict] 。
+  /// 若使用 [`package:sqlite3_simple`](https://pub.dev/packages/sqlite3_simple) Flutter 库，还可参考或直接调用 `sqlite3.saveJiebaDict()` 。
   ///
   /// 若希望自行加载 Simple 原生库，可传入 [override] 进行覆盖，例如:
   /// ```dart
