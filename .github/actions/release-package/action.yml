@@ -27,6 +27,15 @@ runs:
         python scripts/extract_changelog.py "${{ inputs.package-dir }}/CHANGELOG.md" "${{ github.ref_name }}" >> "$GITHUB_OUTPUT"
         echo "EOF" >> "$GITHUB_OUTPUT"
 
+    - name: 准备 Release 名称
+      id: release_meta
+      shell: bash
+      run: |
+        name=$(sed -n 's/^name: *//p' "${{ inputs.package-dir }}/pubspec.yaml" | head -n1)
+        version=$(sed -n 's/^version: *//p' "${{ inputs.package-dir }}/pubspec.yaml" | head -n1)
+        echo "name=$name v$version" >> "$GITHUB_OUTPUT"
+        echo "::notice::Release 名称为 $name v$version"
+
     - name: 解析依赖
       shell: bash
       run: flutter pub get
@@ -56,6 +65,6 @@ runs:
       uses: softprops/action-gh-release@v2
       with:
         tag_name: ${{ github.ref_name }}
-        name: ${{ github.ref_name }}
+        name: ${{ steps.release_meta.outputs.name }}
         body: ${{ steps.changelog.outputs.release_notes }}
         draft: true
