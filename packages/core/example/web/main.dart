@@ -12,6 +12,7 @@ import 'package:web/web.dart';
 
 /// 在 example 目录下执行如下命令以启动 Web 示例
 /// ```
+/// dart pub get
 /// dart tool/serve.dart
 /// ```
 Future<void> main() async {

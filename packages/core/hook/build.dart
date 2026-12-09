@@ -1,7 +1,6 @@
 import 'package:code_assets/code_assets.dart';
 import 'package:hooks/hooks.dart';
-
-import 'src/source/source.dart';
+import 'package:sqlite3_simple_core/src/hook/source/source.dart';
 
 void main(List<String> args) async {
   await build(args, (input, output) async {

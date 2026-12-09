@@ -10,6 +10,7 @@ import 'marked_text.dart';
 
 /// 在 example 目录下执行如下命令以启动 TUI 示例
 /// ```
+/// dart pub get
 /// dart run bin/main.dart
 /// ```
 Future<void> main() async {

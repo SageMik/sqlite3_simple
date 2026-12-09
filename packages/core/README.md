@@ -6,7 +6,7 @@
 
 阅读 [`sqlite3_simple`](../flutter) 的文档，或者 [`example/bin`](example/bin) TUI 示例 和 [`example/web`](example/web) Web 示例，了解使用方法。
 
-在 [`example`](example) 目录下执行 `dart run bin/main.dart` 运行 TUI 示例，执行 `dart tool/serve.dart` 运行 Web 示例：
+在 [`example`](example) 目录下执行 `dart pub get` 下载依赖，随后执行 `dart run bin/main.dart` 运行 TUI 示例，执行 `dart tool/serve.dart` 运行 Web 示例：
 
 | Dart TUI                           | Dart Web                           |
 |------------------------------------|------------------------------------|
